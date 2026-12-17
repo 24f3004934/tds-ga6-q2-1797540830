@@ -1,0 +1,3 @@
+import requests
+
+# Fetch chart page, parse dates and values, and post the JSON report to GitHub.
